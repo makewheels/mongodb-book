@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360" font-family="Microsoft YaHei, sans-serif">
+  <rect width="900" height="360" fill="#ffffff"/>
+
+  <!-- 左：内嵌 -->
+  <text x="225" y="36" text-anchor="middle" font-size="16" font-weight="bold" fill="#3949ab">内嵌：装进同一份文档</text>
+  <rect x="80" y="56" width="290" height="240" rx="14" fill="#eef1fb" stroke="#5c6bc0" stroke-width="2"/>
+  <text x="100" y="88" font-size="14" fill="#333">name: "张三"</text>
+  <text x="100" y="116" font-size="14" fill="#333">orders: [</text>
+  <rect x="110" y="128" width="240" height="60" rx="8" fill="#ffffff" stroke="#9fa8da"/>
+  <text x="122" y="152" font-size="12.5" fill="#666">{ item:"键盘", amount:300 }</text>
+  <text x="122" y="174" font-size="12.5" fill="#666">{ item:"鼠标", amount:100 }</text>
+  <text x="100" y="214" font-size="14" fill="#333">]</text>
+  <text x="225" y="330" text-anchor="middle" font-size="13" fill="#3949ab">一次查询全拿到</text>
+
+  <!-- 右：引用 -->
+  <text x="670" y="36" text-anchor="middle" font-size="16" font-weight="bold" fill="#666">引用：分开存，留指向</text>
+  <rect x="480" y="56" width="160" height="90" rx="12" fill="#eef1fb" stroke="#5c6bc0" stroke-width="2"/>
+  <text x="560" y="86" text-anchor="middle" font-size="13.5" fill="#333">users</text>
+  <text x="560" y="110" text-anchor="middle" font-size="12" fill="#777">{ _id:1001, 张三 }</text>
+  <rect x="700" y="150" width="180" height="140" rx="12" fill="#f4f4f8" stroke="#9fa8da" stroke-width="2"/>
+  <text x="790" y="178" text-anchor="middle" font-size="13.5" fill="#333">orders</text>
+  <text x="790" y="204" text-anchor="middle" font-size="12" fill="#777">{ userId:1001, 键盘 }</text>
+  <text x="790" y="230" text-anchor="middle" font-size="12" fill="#777">{ userId:1001, 鼠标 }</text>
+  <path d="M 700 190 C 660 170, 640 150, 640 130" fill="none" stroke="#f9a825" stroke-width="2" stroke-dasharray="5,4"/>
+  <text x="670" y="330" text-anchor="middle" font-size="13" fill="#666">拿全要查两次，靠 userId 对上</text>
+</svg>
