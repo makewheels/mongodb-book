@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="380" viewBox="0 0 900 380" font-family="Microsoft YaHei, sans-serif">
+  <rect width="900" height="380" fill="#ffffff"/>
+
+  <!-- 左：表格 -->
+  <text x="220" y="36" text-anchor="middle" font-size="16" font-weight="bold" fill="#666">表格存法（关系型）</text>
+  <rect x="40" y="52" width="360" height="44" fill="#eef1fb" stroke="#5c6bc0" stroke-width="2"/>
+  <line x1="130" y1="52" x2="130" y2="96" stroke="#5c6bc0"/>
+  <line x1="200" y1="52" x2="200" y2="96" stroke="#5c6bc0"/>
+  <line x1="300" y1="52" x2="300" y2="96" stroke="#5c6bc0"/>
+  <text x="85" y="80" text-anchor="middle" font-size="13" fill="#333">姓名</text>
+  <text x="165" y="80" text-anchor="middle" font-size="13" fill="#333">年龄</text>
+  <text x="250" y="80" text-anchor="middle" font-size="13" fill="#333">电话1</text>
+  <text x="350" y="80" text-anchor="middle" font-size="13" fill="#333">电话2</text>
+  <rect x="40" y="96" width="360" height="44" fill="#ffffff" stroke="#5c6bc0"/>
+  <line x1="130" y1="96" x2="130" y2="140" stroke="#5c6bc0"/>
+  <line x1="200" y1="96" x2="200" y2="140" stroke="#5c6bc0"/>
+  <line x1="300" y1="96" x2="300" y2="140" stroke="#5c6bc0"/>
+  <text x="85" y="124" text-anchor="middle" font-size="13" fill="#333">张三</text>
+  <text x="165" y="124" text-anchor="middle" font-size="13" fill="#333">30</text>
+  <text x="250" y="124" text-anchor="middle" font-size="13" fill="#333">138…</text>
+  <text x="350" y="124" text-anchor="middle" font-size="13" fill="#333">139…</text>
+  <rect x="40" y="140" width="360" height="44" fill="#ffffff" stroke="#5c6bc0"/>
+  <line x1="130" y1="140" x2="130" y2="184" stroke="#5c6bc0"/>
+  <line x1="200" y1="140" x2="200" y2="184" stroke="#5c6bc0"/>
+  <line x1="300" y1="140" x2="300" y2="184" stroke="#5c6bc0"/>
+  <text x="85" y="168" text-anchor="middle" font-size="13" fill="#333">李四</text>
+  <text x="165" y="168" text-anchor="middle" font-size="13" fill="#333">25</text>
+  <text x="250" y="168" text-anchor="middle" font-size="13" fill="#333">137…</text>
+  <text x="350" y="168" text-anchor="middle" font-size="13" fill="#cf222e">（空）</text>
+  <text x="220" y="220" text-anchor="middle" font-size="13" fill="#cf222e">列必须统一，多/少都别扭</text>
+
+  <!-- 右：文档 -->
+  <text x="670" y="36" text-anchor="middle" font-size="16" font-weight="bold" fill="#3949ab">文档存法（MongoDB）</text>
+  <rect x="480" y="52" width="380" height="180" rx="12" fill="#eef1fb" stroke="#5c6bc0" stroke-width="2"/>
+  <text x="500" y="82" font-size="13.5" fill="#333">{</text>
+  <text x="520" y="106" font-size="13.5" fill="#333">name: "张三",</text>
+  <text x="520" y="130" font-size="13.5" fill="#333">phones: ["138…", "139…"],</text>
+  <text x="520" y="154" font-size="13.5" fill="#333">address: { city: "…" },</text>
+  <text x="520" y="178" font-size="13.5" fill="#333">vip: true</text>
+  <text x="500" y="204" font-size="13.5" fill="#333">}</text>
+  <rect x="480" y="244" width="380" height="60" rx="12" fill="#fff8e1" stroke="#f9a825" stroke-width="2"/>
+  <text x="500" y="270" font-size="13" fill="#666">{ name: "李四", phones: ["137…"] }</text>
+  <text x="500" y="292" font-size="12.5" fill="#e65100">没有的字段，直接不写</text>
+  <text x="670" y="335" text-anchor="middle" font-size="13" fill="#3949ab">每条文档字段可不同，能嵌套</text>
+</svg>
